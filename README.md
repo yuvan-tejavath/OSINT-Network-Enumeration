@@ -24,7 +24,7 @@ A portfolio write-up based on practical cybersecurity training exercises coverin
 ## Key observations from the training records
 
 - The subdomain-enumeration exercise displayed a result count of **84**. The source screenshots also show a Sublist3r execution ending in a Python traceback; this is recorded as a tool execution issue, not as a successful result.
-- The Nmap NSE exercise reported a lab host at `192.168.93.1` with TCP ports `135`, `139`, and `445` open. The service labels shown were `msrpc`, `netbios-ssn`, and `microsoft-ds`.
+- The Nmap NSE exercise reported a lab host at `192.168.93.x` with TCP ports `135`, `139`, and `445` open. The service labels shown were `msrpc`, `netbios-ssn`, and `microsoft-ds`.
 - SMB-related NSE output included a result of `false` for `smb-vuln-ms10-054` and negotiation/receive errors for other SMB checks. These errors do **not** establish that a host is vulnerable or secure.
 - The Snort screenshot contains alerts labelled as UDP port-scan and ICMP ping detection, plus a TCP session-without-three-way-handshake alert.
 
